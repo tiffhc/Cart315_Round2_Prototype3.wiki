@@ -90,9 +90,10 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 7. How do you find the crate interactions? Should we use different interactions/keypresses for breaking the crate and collecting the daikon?
 
-8. Do you think we should have the control guide at the bottom of the screen when game starts?
+8. Do you think we should have the control guide at the bottom of the screen when the game starts?
 
-9. Do you think we should implement icons for special items 
+9. Do you think we should implement icons for special items in the game (icons at the side showing what special items we have in the crates in the current maze, and it will also display different states of these special items, waiting to be found; collected; used, etc)?
+
 <br>
 
 
