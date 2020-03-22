@@ -69,7 +69,7 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 **2. Does the player really spend time to read the controls manual (on the start screen)?**
 
-## 3. Would the player follow the designed route to find the treasure or they prefer to explore the space and try other ways?
+**3. Would the player follow the designed route to find the treasure or they prefer to explore the space and try other ways?**
 
 <br>
 
