@@ -31,5 +31,5 @@ My design question this week is repurposed from my prototype 3 (as the enemy AI 
 
 * Would you like more levels to this maze?
 
-
+* Is there any other special items apart from the carrot that you'd like to be able to use (what other abilities for the player do you want to see)?
 
