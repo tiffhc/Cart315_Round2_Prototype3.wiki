@@ -166,5 +166,58 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 ## Reflection on the result of playtesting:
 
+After discussing with Tiffany, we decided to choose this escape maze prototype for our final game prototype. We will be taking all the suggestions and feedback from our classmates into consideration when we are doing the first iterative prototype.
+
+For iterative prototype 1, I will be mainly working on the environment design and UI design, and Tiffany will be mainly working on the special items/skills (IceCube that freezes the enemy AI for 5 seconds [already done], a portion that adds health, and a shield that protect players for 3 seconds), sound effects and quit button. The following are the details of what I will be working on.
+
+<br>
+
+**Maze Model:**
+
+-Wider (2 person width)
+
+-Maybe lower the wall or scale down the player
+
+-Maybe put more assets/texture inside (need to find the balance as we still want to have the simplicity in the design)
+
+-Close the outer maze wall and start the player somewhere inside the maze
+
+-Replace a current treasure with a staircase to the next level
+
+-Maybe have a top cover for level 1, so we can make the level 1 maze darker and we will have a chance to add some lights (candle and fire) inside the maze
+
+-Have a harder level 2 (bigger maze, hexagon shape?)
+
+-Level 2 will not have any cover (able to see the skybox)
+
+-Level 2 has a door, maybe opens to a treasure room, the key will be hidden somewhere at level 1
+
+-Trap in the maze 
+
+-Mirror in the maze to teleport (maybe connected to trap room)
+
+<br>
+
+**Minimap**
+
+-Change player icon (player know which direction he/she is facing)
+
+-Redesign the minimap (maybe make it round to fix the overall art style)
+
+<br>
+
+**UI**
+
+-UI redesign (Game start and game over)
+
+-Control guide for E and F
+
+-Control guide for special items/skills (press the icon to trigger the special ability? Use the ability once they receive it)
+
+-Health bar turns red when health point is low / Game Screen have red flash when health point is low
+
+<br>
+
+We are still refining our ideas, we will be testing all the ideas we have in the iterative prototype 1, and decide how should the final game looks like.
 
 <br>
