@@ -99,8 +99,72 @@ https://www.youtube.com/watch?v=9W0xLonwbLo
 
 ## Notes from playtesting:
 
+**Lighting**
+
+-Most of the playtesters mentioned that the maze is not dark enough and some of them did not notice the light we put on the player.
+
+<br>
+
+**Enemy AI**
+
+-Playtesters prefer to have a way to attack the enemy as the slowing down was not actually helping them from escaping from the enemy.
+
+<br>
+
+**Special items/skills**
+
+-Most playtesters did not see the connections between the daikon and the enemy.
+
+-Almost all of the playtesters prefer to have an item that increases player health.
+
+-One playtester suggests having an ability to look through the maze wall.
+
+<br>
+
+**Minimap**
+
+-Most playtesters prefer to have the player icons to not be in round shape, as it does not tell which direction the player is currently facing.
+
+-Some of the playtesters mentioned that they are not able to see the maze from the minimap, but it is done on purpose as we want the players to explore the maze. It would be too easy for them to find the treasure if they can see everything in the top view.
+
+<br>
+
+**UI**
+
+-We had problems with the canvas scales, we will be fixing it in the next iterative prototype.
+
+-Most playtesters mentioned the overlapped text elements on the game start screen.
+
+-Most playtesters agreed that the health bar turning red helps them with noticing the current health status, and one of the playtesters mentioned that maybe a red screen flash may do a better job. 
+
+-Most playtesters agreed that we should have a control guide (E and F) display even after the game starts.
+
+-Most of the playtesters agreed that the special items’ icons will be good to include to give them an overview of the special items in the game.
+
+<br>
+
+**Maze**
+
+-The maze is a bit narrow, but some playtester believes the narrowness successfully created tension for the game.
+
+-Almost all playtesters prefer to have more levels for the maze and to have more stuff inside the maze to make it less plain.
+
+-One playtester also suggested to add a door, so the players have to find the key to open the door.
+
+-Some of them also suggested adding some trap in the maze.
+
+<br>
+
+**Controls and camera**
+
+-Most playtesters find the controls and camera are working well. However, some of them think the camera movement is too fast and feels unpleasant while playing.
+
+-Some of the playtesters also think the keypresses for picking up and dropping is not very intuitive. And they suggest us to try mouseclick.
+
+
 <br>
 
 ## Reflection on the result of playtesting:
+
 
 <br>
