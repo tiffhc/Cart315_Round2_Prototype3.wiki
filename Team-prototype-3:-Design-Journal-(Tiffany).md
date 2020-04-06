@@ -33,3 +33,16 @@ My design question this week is repurposed from my prototype 3 (as the enemy AI 
 
 * Is there any other special items apart from the carrot that you'd like to be able to use (what other abilities for the player do you want to see)?
 
+### Post-Playtesting
+
+## Notes from playtesting
+
+* For most playtesters, the source of tension came from the AI bunny that was chasing name rather than the "dark" atmosphere. 
+
+
+## Reflection on result of playtest
+Upon a call to discuss the changes we'd implement for interative 1 with my teammates, I gathered that:
+
+
+
+
