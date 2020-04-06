@@ -37,7 +37,18 @@ My design question this week is repurposed from my prototype 3 (as the enemy AI 
 
 ## Notes from playtesting
 
-* For most playtesters, the source of tension came from the AI bunny that was chasing name rather than the "dark" atmosphere. 
+* For most playtesters, the source of tension came from the AI bunny that was chasing name rather than the "dark" atmosphere. One of the reason might be because the atmosphere and the lightning were not dark enough to create a noticeable difference and impact. 
+
+* Most playtesters mentionned that they do not think that attacking the AI is required, however, they did 
+
+
+* There was a mix in feedback regarding the assets to give health back to the player. Some believed that the balance between the AI damage and the player's abilities to run away was good, whereas others though that having an to revive health would better. 
+
+* The mini-map was 
+
+
+* Playtesters suggested to extend the maze rather than having another "level". 
+
 
 
 ## Reflection on result of playtest
